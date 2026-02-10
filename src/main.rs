@@ -26,7 +26,6 @@ async fn get_weater_alerts() -> Result<AlertsResponse, Box<dyn::std::error::Erro
     Ok(alerts)
 }
 
-
 async fn print_weather_alerts() -> Result<(), Box<dyn std::error::Error>> {
     let alerts = get_weater_alerts().await?;
 
